@@ -1,0 +1,7 @@
+baseURL = "https://vamsi510045.github.io/"
+languageCode = "en-us"
+title = "Vamsi Engineering Portfolio"
+theme = "PaperMod"
+
+[params]
+author = "Vamsi"
