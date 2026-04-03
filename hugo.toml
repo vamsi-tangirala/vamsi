@@ -1,7 +1,34 @@
-baseURL = "https://vamsi510045.github.io/"
+baseURL = "https://vamsi-tangirala.github.io/vamsi/"
 languageCode = "en-us"
 title = "Vamsi Engineering Portfolio"
 theme = "PaperMod"
 
 [params]
 author = "Vamsi"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[menu]
+
+[[menu.main]]
+name = "Home"
+url = "/"
+weight = 1
+
+[[menu.main]]
+name = "Projects"
+url = "/projects/"
+weight = 2
+
+[[menu.main]]
+name = "About"
+url = "/about/"
+weight = 3
+
+[[menu.main]]
+name = "Resume"
+url = "/resume/"
+weight = 4
