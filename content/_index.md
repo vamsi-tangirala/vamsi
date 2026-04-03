@@ -1,11 +1,12 @@
 +++
 title = "Vamsi | Thermal-Fluid Systems & CFD"
+layout = "home"
 draft = false
 +++
 
 # Vamsi Krishna Tangirala
 
-Mechanical engineering student focused on **thermal engineering, computational fluid dynamics (CFD), and thermal-fluid systems**.
+Mechanical engineering student focused on **thermal-fluid systems, computational fluid dynamics (CFD), and heat transfer**.
 
 My work explores the **behavior and optimization of heat transfer and fluid flow in engineered systems**, combining **numerical simulation, theoretical analysis, and computational modeling**.
 
@@ -13,7 +14,7 @@ My work explores the **behavior and optimization of heat transfer and fluid flow
 
 ## Research Interests
 
-My interests lie in **transport phenomena within thermal-fluid systems**, with an emphasis on the interaction between fluid mechanics and heat transfer.
+My interests lie in **transport phenomena within thermal-fluid systems**, particularly in the interaction between fluid mechanics and heat transfer.
 
 Current areas of exploration include:
 
@@ -31,7 +32,7 @@ I am currently investigating the **effect of externally introduced transverse vi
 
 The study focuses on how **mechanically induced oscillations alter flow structures, turbulence characteristics, and thermal transport behavior** within the system.
 
-Simulations are conducted using **OpenFOAM-based CFD frameworks**, with analysis centered on:
+Simulations are conducted using **OpenFOAM-based frameworks**, with analysis centered on:
 
 - velocity field evolution  
 - turbulence dynamics  
@@ -40,11 +41,10 @@ Simulations are conducted using **OpenFOAM-based CFD frameworks**, with analysis
 
 ---
 
-## Selected Projects
+## Selected Work
 
-- Capillary Tube Design Optimization in Vapor Compression Refrigeration Systems  
-- CFD Analysis of Heat Exchanger Under External Vibrations  
-- OpenFOAM-Based Flow Simulation Studies  
+- [Capillary Tube Design Optimization in Vapor Compression Systems](/vamsi/projects/helical-tube/)
+- [CFD Analysis of Heat Exchanger Under External Vibrations](/vamsi/projects/heat-exchanger/)
 
 ---
 
@@ -53,7 +53,7 @@ Simulations are conducted using **OpenFOAM-based CFD frameworks**, with analysis
 ### Simulation & CFD
 - OpenFOAM  
 - BaramFlow  
-- Numerical modeling and analysis  
+- Numerical modeling  
 
 ### CAD & Geometry
 - Autodesk Fusion  
