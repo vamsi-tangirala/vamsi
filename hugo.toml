@@ -4,9 +4,11 @@ title = "Vamsi Engineering Portfolio"
 theme = "PaperMod"
 
 [params]
-author = "Vamsi"
+author = " "
 disableSpecial1stPost = true
 mainSections = []
+ShowPostMeta = false
+disableKinds = ["RSS"]
 
 [markup]
   [markup.goldmark]

@@ -1,8 +1,8 @@
 +++
 title = "Resume"
 draft = false
+showMeta = false
 +++
-### Download
 
 [Download CV](/vamsi/resume/Vamsi_Tangirala_CV.pdf)
 
