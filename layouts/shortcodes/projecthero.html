@@ -1,0 +1,26 @@
+
+<section class="project-showcase">
+  <div class="project-label">{{ .Get "category" }}</div>
+
+  <h2 class="project-heading">{{ .Get "heading" }}</h2>
+
+  <p class="project-description">
+    {{ .Get "description" }}
+  </p>
+
+  <div class="project-links">
+    <a class="project-link primary"
+       href="{{ .Get "demo" }}"
+       target="_blank"
+       rel="noopener noreferrer">
+      Launch Application ↗
+    </a>
+
+    <a class="project-link secondary"
+       href="{{ .Get "github" }}"
+       target="_blank"
+       rel="noopener noreferrer">
+      View Source Code ↗
+    </a>
+  </div>
+</section>

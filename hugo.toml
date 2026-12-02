@@ -1,5 +1,5 @@
 baseURL = "https://vamsi-tangirala.github.io/vamsi/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Vamsi Engineering Portfolio"
 theme = "PaperMod"
 
@@ -28,6 +28,11 @@ url = "/projects/"
 weight = 2
 
 [[menu.main]]
+name = "Experience"
+url = "/experience/"
+weight = 3
+
+[[menu.main]]
 name = "Resume"
 url = "/resume/"
-weight = 3
+weight = 4

@@ -11,3 +11,8 @@ Read https://github.com/adityatelange/hugo-PaperMod/wiki/FAQs#bundling-custom-cs
 .post-content a:hover {
   color: #0b57d0;
 }
+
+/* Remove author/meta line completely */
+.post-meta {
+  display: none !important;
+}

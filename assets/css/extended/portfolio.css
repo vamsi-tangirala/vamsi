@@ -1,0 +1,148 @@
+
+/* Portfolio project showcase */
+
+.project-showcase {
+  margin: 0 0 2.5rem;
+  padding: 2rem;
+  background: var(--entry);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.project-label {
+  color: var(--secondary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.post-content .project-heading {
+  margin: 1rem 0;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.project-description {
+  max-width: 600px;
+  color: var(--secondary);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.post-content .project-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.post-content .project-link.primary {
+  background: var(--primary);
+  color: var(--theme);
+}
+
+.post-content .project-link.secondary {
+  border: 1px solid var(--border);
+  color: var(--primary);
+}
+
+.project-link:hover {
+  opacity: 0.8;
+}
+
+.post-content h2 {
+  margin-top: 2rem;
+}
+
+.post-content table {
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .project-showcase {
+    padding: 1.25rem;
+  }
+
+  .project-links {
+    flex-direction: column;
+  }
+}
+
+
+/* Research experience page refinements */
+
+.post-single .post-header {
+  margin-bottom: 2rem;
+}
+
+.post-single .post-title {
+  font-size: clamp(2rem, 4vw, 2.7rem);
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+
+.post-content h2 {
+  margin-top: 2.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.post-content h3 {
+  margin-top: 1.75rem;
+  font-size: 1.15rem;
+}
+
+.post-content table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.5rem 0;
+}
+
+.post-content th {
+  background: var(--entry);
+}
+
+
+/* Homepage typography and readability */
+
+.post-content > h1:first-child {
+  font-size: clamp(2.1rem, 5vw, 3rem);
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.post-content h2 {
+  letter-spacing: -0.025em;
+}
+
+.post-content p {
+  line-height: 1.75;
+}
+
+.post-content ul {
+  padding-left: 1.5rem;
+}
+
+.post-content li {
+  margin-bottom: 0.45rem;
+}
+
+.post-content hr {
+  margin: 2.5rem 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+}
