@@ -5,23 +5,9 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
-<title>CFD Analysis of Heat Exchanger | Vamsi Engineering Portfolio</title>
+<title>Ultrasound-Assisted Heat Transfer | OpenFOAM | Vamsi Engineering Portfolio</title>
 <meta name="keywords" content="">
-<meta name="description" content="Overview
-CFD simulation of a heat exchanger under external vibration conditions.
-Objectives
-
-analyze heat transfer enhancement
-compare vibrating vs non-vibrating systems
-
-Tools Used
-
-OpenFOAM
-CFD analysis
-
-## Project Documentation
-The project presentation contains the technical details and findings of the double-pipe heat exchanger investigation.
-**[Download Project Presentation (PPTX)](/vamsi/files/double_pipe_heat_exchanger.pptx)**">
+<meta name="description" content="Transient CFD investigation of 2 MHz oscillatory flow in a heat exchanger, combining OpenFOAM simulations with analytical structural-acoustic modeling.">
 <meta name="author" content=" ">
 <link rel="canonical" href="https://vamsi-tangirala.github.io/vamsi/projects/heat-exchanger/">
 <link crossorigin="anonymous" href="/vamsi/assets/css/stylesheet.638e2aff36c331b8e1c307bad47981153495443146583b9392ef244a00abfdbc.css" integrity="sha256-Y44q/zbDMbjhwwe61HmBFTSVRDFGWDuTku8kSgCr/bw=" rel="preload stylesheet" as="style">
@@ -107,33 +93,16 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 <meta property="og:url" content="https://vamsi-tangirala.github.io/vamsi/projects/heat-exchanger/">
   <meta property="og:site_name" content="Vamsi Engineering Portfolio">
-  <meta property="og:title" content="CFD Analysis of Heat Exchanger">
-  <meta property="og:description" content="Overview CFD simulation of a heat exchanger under external vibration conditions.
-Objectives analyze heat transfer enhancement compare vibrating vs non-vibrating systems Tools Used OpenFOAM CFD analysis ## Project Documentation
-The project presentation contains the technical details and findings of the double-pipe heat exchanger investigation.
-**[Download Project Presentation (PPTX)](/vamsi/files/double_pipe_heat_exchanger.pptx)**">
+  <meta property="og:title" content="Ultrasound-Assisted Heat Transfer | OpenFOAM">
+  <meta property="og:description" content="Transient CFD investigation of 2 MHz oscillatory flow in a heat exchanger, combining OpenFOAM simulations with analytical structural-acoustic modeling.">
   <meta property="og:locale" content="en-us">
   <meta property="og:type" content="article">
     <meta property="article:section" content="projects">
     <meta property="article:published_time" content="2026-03-07T00:00:00+00:00">
     <meta property="article:modified_time" content="2026-03-07T00:00:00+00:00">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="CFD Analysis of Heat Exchanger">
-<meta name="twitter:description" content="Overview
-CFD simulation of a heat exchanger under external vibration conditions.
-Objectives
-
-analyze heat transfer enhancement
-compare vibrating vs non-vibrating systems
-
-Tools Used
-
-OpenFOAM
-CFD analysis
-
-## Project Documentation
-The project presentation contains the technical details and findings of the double-pipe heat exchanger investigation.
-**[Download Project Presentation (PPTX)](/vamsi/files/double_pipe_heat_exchanger.pptx)**">
+<meta name="twitter:title" content="Ultrasound-Assisted Heat Transfer | OpenFOAM">
+<meta name="twitter:description" content="Transient CFD investigation of 2 MHz oscillatory flow in a heat exchanger, combining OpenFOAM simulations with analytical structural-acoustic modeling.">
 
 
 <script type="application/ld+json">
@@ -150,7 +119,7 @@ The project presentation contains the technical details and findings of the doub
     {
       "@type": "ListItem",
       "position":  2 ,
-      "name": "CFD Analysis of Heat Exchanger",
+      "name": "Ultrasound-Assisted Heat Transfer | OpenFOAM",
       "item": "https://vamsi-tangirala.github.io/vamsi/projects/heat-exchanger/"
     }
   ]
@@ -160,14 +129,14 @@ The project presentation contains the technical details and findings of the doub
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "CFD Analysis of Heat Exchanger",
-  "name": "CFD Analysis of Heat Exchanger",
-  "description": "Overview CFD simulation of a heat exchanger under external vibration conditions.\nObjectives analyze heat transfer enhancement compare vibrating vs non-vibrating systems Tools Used OpenFOAM CFD analysis ## Project Documentation\nThe project presentation contains the technical details and findings of the double-pipe heat exchanger investigation.\n**[Download Project Presentation (PPTX)](/vamsi/files/double_pipe_heat_exchanger.pptx)**\n",
+  "headline": "Ultrasound-Assisted Heat Transfer | OpenFOAM",
+  "name": "Ultrasound-Assisted Heat Transfer | OpenFOAM",
+  "description": "Transient CFD investigation of 2 MHz oscillatory flow in a heat exchanger, combining OpenFOAM simulations with analytical structural-acoustic modeling.",
   "keywords": [
     
   ],
-  "articleBody": "Overview CFD simulation of a heat exchanger under external vibration conditions.\nObjectives analyze heat transfer enhancement compare vibrating vs non-vibrating systems Tools Used OpenFOAM CFD analysis ## Project Documentation\nThe project presentation contains the technical details and findings of the double-pipe heat exchanger investigation.\n**[Download Project Presentation (PPTX)](/vamsi/files/double_pipe_heat_exchanger.pptx)**\n",
-  "wordCount" : "48",
+  "articleBody": "Project Overview Research Area: Computational Fluid Dynamics | Heat Transfer | Acoustic-Fluid Interactions\nProject Type: B.Tech Major Project\nInstitution: JNTUH University College of Engineering, Science and Technology Hyderabad\nSoftware: OpenFOAM\nNumerical Solver: pimpleFoam\nProject Guide: Ms. T. Ramadevi\nThis project investigates the response of fluid flow and thermal transport to high-frequency oscillatory excitation in a simplified double-pipe heat exchanger domain.\nThe research combines transient CFD simulations using OpenFOAM with analytical structural-acoustic calculations based on Timoshenko beam theory, examining the potential application of ultrasonic excitation to convective heat transfer enhancement.\nThe investigation focuses on the numerical behavior of oscillatory flow, thermal transport, theoretical resonance conditions, and the challenges associated with accurately resolving high-frequency fluid motion.\nResearch Motivation Conventional heat exchangers rely primarily on fluid flow and temperature differences to transfer thermal energy. Improving heat transfer often requires increasing flow rates, modifying surface geometry, or introducing additional mixing mechanisms.\nUltrasonic excitation offers an alternative approach by introducing oscillatory motion that may influence fluid transport through mechanisms such as acoustic streaming.\nHowever, predicting these effects numerically is challenging because ultrasonic-frequency motion involves extremely small timescales and thin near-wall transport regions.\nResearch question:\nCan a simplified transient CFD framework capture the hydrodynamic and thermal response to high-frequency oscillatory forcing, and what additional modeling requirements are necessary to quantify heat transfer enhancement reliably?\nResearch Objectives Develop a transient CFD model of oscillatory flow using OpenFOAM. Investigate the velocity and temperature fields under prescribed 2 MHz inlet excitation. Estimate structural-wave characteristics and theoretical resonance conditions using Timoshenko beam theory. Examine mesh sensitivity and the numerical limitations of high-frequency simulations. Establish a computational foundation for future studies of ultrasound-assisted heat transfer enhancement. Computational Methodology 1. Computational Geometry The investigation considered the internal fluid passage of a double-pipe heat exchanger.\nA simplified 5° axisymmetric wedge domain was generated using OpenFOAM’s blockMesh utility.\nGeometric Parameter Value Internal pipe diameter 18 mm Axial computational length 1.00028 m Wedge angle 5° Radial divisions 20 Axial divisions 800 Circumferential divisions 1 Principal mesh 16,000 cells The wedge representation reduced computational expense while retaining the axial and radial dimensions needed to investigate transient flow behavior.\n2. Numerical Model The flow simulation was configured using OpenFOAM’s pimpleFoam solver, employing the PIMPLE pressure–velocity coupling algorithm.\nThe computational model used a transient, incompressible, laminar formulation with a prescribed sinusoidal inlet velocity.\nTemperature transport was configured separately through a scalar transport equation.\nOperating Parameter Value Working fluid Water Mean inlet velocity 0.5 m/s Nominal Reynolds number Approximately 9,000 Excitation frequency 2 MHz Displacement-equivalent amplitude 25 µm Inlet temperature 300 K Wall temperature 350 K Physical simulation duration 0.0002 s Excitation cycles 400 Modeling distinction: The excitation was imposed through the inlet velocity boundary condition. The CFD model did not directly simulate mechanical wall vibration, compressible acoustic-wave propagation, or two-way fluid–structure interaction.\n3. Oscillatory Flow Excitation The imposed inlet velocity followed a harmonic formulation:\n[ U(t)=U_0+A\\omega\\sin(\\omega t) ]\nwhere:\n(U_0) is the nominal mean inlet velocity. (A) is the displacement-equivalent amplitude. (\\omega=2\\pi f) is the angular frequency. (f) is the excitation frequency. For the selected parameters, the calculated harmonic velocity amplitude was approximately 314.16 m/s.\nThis is the amplitude of the imposed velocity oscillation, not the mean flow velocity or a verified acoustic streaming velocity.\n4. Structural-Acoustic Analysis Analytical calculations based on Timoshenko beam theory were performed to investigate structural-wave propagation characteristics.\nUnlike Euler–Bernoulli beam theory, the Timoshenko formulation accounts for shear deformation and rotary inertia.\nThe analytical investigation considered a steel pipe and estimated the relationship between excitation frequency, wavelength, and theoretical resonance conditions.\nThe resulting estimates were used to inform the computational domain length.\nNumerical Investigation Mesh Sensitivity Assessment Three structured mesh configurations were examined to investigate the sensitivity of predicted velocity and temperature fields to spatial discretization.\nMesh Cells Maximum Velocity (m/s) Maximum Temperature (K) Coarse 4,000 433.6113 299.8901 Medium 16,000 527.4200 299.9960 Fine 64,000 614.8914 299.9790 The maximum velocity continued to change with increasing mesh resolution. The medium-to-fine difference was approximately 16.6% relative to the medium-mesh result.\nThe 16,000-cell configuration was selected for the principal investigation as a computationally manageable mesh.\nThe assessment did not establish formal grid independence. Additional near-wall refinement and convergence testing would be required for reliable quantitative predictions.\nResults and Discussion 1. Hydrodynamic Response The transient simulation generated velocity fields exhibiting spatial variations under the imposed high-frequency inlet excitation.\nThe velocity contours and sampled profiles illustrated the short-duration response of the incompressible-flow model to harmonic forcing.\nThe analytical framework separately estimated an acoustic streaming velocity of approximately 21.30 m/s.\nHowever, the CFD results represented instantaneous velocity fields. A converged, time-averaged second-order acoustic streaming field was not independently established.\nConsequently, the numerical results should be interpreted as oscillatory inlet-driven flow rather than direct verification of acoustic streaming.\n2. Transient Thermal Response Temperature transport was investigated using a prescribed fluid inlet temperature of 300 K and a heated wall temperature of 350 K.\nThe simulated temperature field remained close to the initial fluid temperature throughout most of the computational domain.\nAt the final simulated time of 0.0002 s, the reported maximum internal-cell temperature was approximately 300.109 K.\nThe estimated thermal diffusion distance over this short interval was approximately 5.35 µm, substantially smaller than the nominal radial mesh spacing.\nThis limited the ability of the numerical model to resolve near-wall thermal gradients and quantify sustained convective heat transfer enhancement.\n3. Analytical Resonance Predictions The Timoshenko-based calculations produced the following theoretical estimates:\nParameter Analytical Estimate Excitation frequency 2 MHz Wavelength 2.588 mm Half-wavelength 1.294 mm Nearest half-wavelength mode 773 Theoretical resonant length 1.000284 m Resonance amplification factor 1.704 These values represent analytical predictions rather than experimentally verified resonance characteristics or results of a coupled structural CFD simulation.\n4. Potential Heat Transfer Enhancement An analytical velocity-based correlation estimated a potential heat transfer enhancement factor of approximately 5.17.\nThis value was not calculated from CFD-derived Nusselt numbers or wall heat flux.\nTherefore, it should be treated as a theoretical estimate requiring further numerical and experimental validation, not as a demonstrated performance improvement.\nKey Research Findings The investigation produced several important observations:\nA transient OpenFOAM framework was configured for prescribed high-frequency oscillatory inlet forcing. Velocity fields exhibited substantial variations under harmonic excitation. The short simulated interval limited the development and resolution of thermal transport. Analytical structural-wave calculations provided theoretical wavelength and resonance estimates. Mesh sensitivity remained significant, particularly for peak velocity predictions. Quantitative validation of acoustic streaming and sustained heat transfer enhancement requires more advanced numerical treatment. The primary outcome was the development and preliminary assessment of a simplified computational framework, rather than a validated heat exchanger performance optimization.\nTechnical Challenges and Limitations High-Frequency Temporal Resolution At 2 MHz, the excitation period is only 0.5 µs. Accurately resolving such oscillations requires sufficiently small time steps and careful numerical verification.\nNear-Wall Mesh Resolution Acoustic viscous and thermal boundary layers can be substantially thinner than the characteristic bulk-flow mesh dimensions.\nThe present structured mesh did not include dedicated near-wall refinement sufficient to resolve these regions.\nAcoustic Modeling The incompressible-flow formulation did not directly capture compressible acoustic-wave propagation or structural vibration of the pipe wall.\nFlow-Regime Modeling Although the nominal Reynolds number was approximately 9,000, the numerical formulation did not employ an explicit turbulence model.\nThis limits the physical interpretation of the computed velocity and thermal fields.\nValidation The study did not establish formal grid convergence, experimental agreement, or a CFD-derived heat transfer enhancement factor.\nThese limitations define the requirements for future development of the numerical framework.\nFuture Research Directions Potential extensions of this work include:\nImplementing physically representative vibrating-wall boundary conditions or coupled fluid–structure interaction. Investigating compressible acoustic formulations to capture acoustic-wave propagation. Performing systematic mesh and time-step convergence studies. Resolving near-wall acoustic and thermal boundary layers. Comparing baseline and acoustically excited cases using wall heat flux, Nusselt number, and pressure-drop measurements. Performing frequency- and amplitude-dependent parametric investigations. Validating numerical predictions against published experimental measurements. Tools and Technical Skills Category Methods / Tools CFD OpenFOAM Solver pimpleFoam Meshing blockMesh Numerical methods Transient finite-volume CFD, PIMPLE Thermal modeling Scalar temperature transport Analytical modeling Timoshenko beam theory Research topics Oscillatory flow, acoustic streaming, convective heat transfer Numerical assessment Mesh sensitivity, transient field analysis Project Documentation Project: Enhancement of Heat Transfer in Heat Exchangers via Externally Introduced Acoustic Vibrations: A CFD-Based Investigation Using OpenFOAM\nInstitution: JNTUH University College of Engineering, Science and Technology Hyderabad\nProject Guide: Ms. T. Ramadevi\nDownload Project Presentation (PPTX)\nConclusion This project provided experience in configuring and investigating transient CFD simulations involving high-frequency oscillatory flow, numerical heat transfer, and analytical structural-acoustic modeling.\nThe investigation demonstrated the importance of distinguishing between prescribed oscillatory motion, theoretically predicted acoustic streaming, and independently validated thermal enhancement.\nThe computational framework and its identified limitations provide a foundation for more advanced research in ultrasound-assisted heat transfer, fluid–structure interactions, and computational thermal engineering.\n",
+  "wordCount" : "1458",
   "inLanguage": "en",
   "datePublished": "2026-03-07T00:00:00Z",
   "dateModified": "2026-03-07T00:00:00Z",
@@ -248,27 +217,409 @@ The project presentation contains the technical details and findings of the doub
   <header class="post-header">
     
     <h1 class="post-title entry-hint-parent">
-      CFD Analysis of Heat Exchanger
+      Ultrasound-Assisted Heat Transfer | OpenFOAM
     </h1>
     <div class="post-meta"><span title='2026-03-07 00:00:00 +0000 UTC'>March 7, 2026</span>&nbsp;·&nbsp;<span> </span>
 
 </div>
-  </header> 
-  <div class="post-content"><h2 id="overview">Overview<a hidden class="anchor" aria-hidden="true" href="#overview">#</a></h2>
-<p>CFD simulation of a heat exchanger under external vibration conditions.</p>
-<h2 id="objectives">Objectives<a hidden class="anchor" aria-hidden="true" href="#objectives">#</a></h2>
+  </header> <div class="toc">
+    <details  open>
+        <summary accesskey="c" title="(Alt + C)">
+            <span class="details">Table of Contents</span>
+        </summary>
+
+        <div class="inner"><ul>
+                <li>
+                    <a href="#project-overview" aria-label="Project Overview">Project Overview</a></li>
+                <li>
+                    <a href="#research-motivation" aria-label="Research Motivation">Research Motivation</a></li>
+                <li>
+                    <a href="#research-objectives" aria-label="Research Objectives">Research Objectives</a></li>
+                <li>
+                    <a href="#computational-methodology" aria-label="Computational Methodology">Computational Methodology</a><ul>
+                        
+                <li>
+                    <a href="#1-computational-geometry" aria-label="1. Computational Geometry">1. Computational Geometry</a></li>
+                <li>
+                    <a href="#2-numerical-model" aria-label="2. Numerical Model">2. Numerical Model</a></li>
+                <li>
+                    <a href="#3-oscillatory-flow-excitation" aria-label="3. Oscillatory Flow Excitation">3. Oscillatory Flow Excitation</a></li>
+                <li>
+                    <a href="#4-structural-acoustic-analysis" aria-label="4. Structural-Acoustic Analysis">4. Structural-Acoustic Analysis</a></li></ul>
+                </li>
+                <li>
+                    <a href="#numerical-investigation" aria-label="Numerical Investigation">Numerical Investigation</a><ul>
+                        
+                <li>
+                    <a href="#mesh-sensitivity-assessment" aria-label="Mesh Sensitivity Assessment">Mesh Sensitivity Assessment</a></li></ul>
+                </li>
+                <li>
+                    <a href="#results-and-discussion" aria-label="Results and Discussion">Results and Discussion</a><ul>
+                        
+                <li>
+                    <a href="#1-hydrodynamic-response" aria-label="1. Hydrodynamic Response">1. Hydrodynamic Response</a></li>
+                <li>
+                    <a href="#2-transient-thermal-response" aria-label="2. Transient Thermal Response">2. Transient Thermal Response</a></li>
+                <li>
+                    <a href="#3-analytical-resonance-predictions" aria-label="3. Analytical Resonance Predictions">3. Analytical Resonance Predictions</a></li>
+                <li>
+                    <a href="#4-potential-heat-transfer-enhancement" aria-label="4. Potential Heat Transfer Enhancement">4. Potential Heat Transfer Enhancement</a></li></ul>
+                </li>
+                <li>
+                    <a href="#key-research-findings" aria-label="Key Research Findings">Key Research Findings</a></li>
+                <li>
+                    <a href="#technical-challenges-and-limitations" aria-label="Technical Challenges and Limitations">Technical Challenges and Limitations</a><ul>
+                        
+                <li>
+                    <a href="#high-frequency-temporal-resolution" aria-label="High-Frequency Temporal Resolution">High-Frequency Temporal Resolution</a></li>
+                <li>
+                    <a href="#near-wall-mesh-resolution" aria-label="Near-Wall Mesh Resolution">Near-Wall Mesh Resolution</a></li>
+                <li>
+                    <a href="#acoustic-modeling" aria-label="Acoustic Modeling">Acoustic Modeling</a></li>
+                <li>
+                    <a href="#flow-regime-modeling" aria-label="Flow-Regime Modeling">Flow-Regime Modeling</a></li>
+                <li>
+                    <a href="#validation" aria-label="Validation">Validation</a></li></ul>
+                </li>
+                <li>
+                    <a href="#future-research-directions" aria-label="Future Research Directions">Future Research Directions</a></li>
+                <li>
+                    <a href="#tools-and-technical-skills" aria-label="Tools and Technical Skills">Tools and Technical Skills</a></li>
+                <li>
+                    <a href="#project-documentation" aria-label="Project Documentation">Project Documentation</a></li>
+                <li>
+                    <a href="#conclusion" aria-label="Conclusion">Conclusion</a>
+                </li>
+            </ul>
+        </div>
+    </details>
+</div>
+
+  <div class="post-content"><h2 id="project-overview">Project Overview<a hidden class="anchor" aria-hidden="true" href="#project-overview">#</a></h2>
+<p><strong>Research Area:</strong> Computational Fluid Dynamics | Heat Transfer | Acoustic-Fluid Interactions</p>
+<p><strong>Project Type:</strong> B.Tech Major Project<br>
+<strong>Institution:</strong> JNTUH University College of Engineering, Science and Technology Hyderabad<br>
+<strong>Software:</strong> OpenFOAM<br>
+<strong>Numerical Solver:</strong> pimpleFoam<br>
+<strong>Project Guide:</strong> Ms. T. Ramadevi</p>
+<p>This project investigates the response of fluid flow and thermal transport to high-frequency oscillatory excitation in a simplified double-pipe heat exchanger domain.</p>
+<p>The research combines transient CFD simulations using <strong>OpenFOAM</strong> with analytical structural-acoustic calculations based on <strong>Timoshenko beam theory</strong>, examining the potential application of ultrasonic excitation to convective heat transfer enhancement.</p>
+<p>The investigation focuses on the numerical behavior of oscillatory flow, thermal transport, theoretical resonance conditions, and the challenges associated with accurately resolving high-frequency fluid motion.</p>
+<hr>
+<h2 id="research-motivation">Research Motivation<a hidden class="anchor" aria-hidden="true" href="#research-motivation">#</a></h2>
+<p>Conventional heat exchangers rely primarily on fluid flow and temperature differences to transfer thermal energy. Improving heat transfer often requires increasing flow rates, modifying surface geometry, or introducing additional mixing mechanisms.</p>
+<p>Ultrasonic excitation offers an alternative approach by introducing oscillatory motion that may influence fluid transport through mechanisms such as acoustic streaming.</p>
+<p>However, predicting these effects numerically is challenging because ultrasonic-frequency motion involves extremely small timescales and thin near-wall transport regions.</p>
+<p><strong>Research question:</strong></p>
+<p>Can a simplified transient CFD framework capture the hydrodynamic and thermal response to high-frequency oscillatory forcing, and what additional modeling requirements are necessary to quantify heat transfer enhancement reliably?</p>
+<h2 id="research-objectives">Research Objectives<a hidden class="anchor" aria-hidden="true" href="#research-objectives">#</a></h2>
+<ol>
+<li>Develop a transient CFD model of oscillatory flow using OpenFOAM.</li>
+<li>Investigate the velocity and temperature fields under prescribed 2 MHz inlet excitation.</li>
+<li>Estimate structural-wave characteristics and theoretical resonance conditions using Timoshenko beam theory.</li>
+<li>Examine mesh sensitivity and the numerical limitations of high-frequency simulations.</li>
+<li>Establish a computational foundation for future studies of ultrasound-assisted heat transfer enhancement.</li>
+</ol>
+<hr>
+<h2 id="computational-methodology">Computational Methodology<a hidden class="anchor" aria-hidden="true" href="#computational-methodology">#</a></h2>
+<h3 id="1-computational-geometry">1. Computational Geometry<a hidden class="anchor" aria-hidden="true" href="#1-computational-geometry">#</a></h3>
+<p>The investigation considered the internal fluid passage of a double-pipe heat exchanger.</p>
+<p>A simplified <strong>5° axisymmetric wedge domain</strong> was generated using OpenFOAM&rsquo;s <code>blockMesh</code> utility.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Geometric Parameter</th>
+					<th>Value</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Internal pipe diameter</td>
+					<td>18 mm</td>
+			</tr>
+			<tr>
+					<td>Axial computational length</td>
+					<td>1.00028 m</td>
+			</tr>
+			<tr>
+					<td>Wedge angle</td>
+					<td>5°</td>
+			</tr>
+			<tr>
+					<td>Radial divisions</td>
+					<td>20</td>
+			</tr>
+			<tr>
+					<td>Axial divisions</td>
+					<td>800</td>
+			</tr>
+			<tr>
+					<td>Circumferential divisions</td>
+					<td>1</td>
+			</tr>
+			<tr>
+					<td>Principal mesh</td>
+					<td>16,000 cells</td>
+			</tr>
+	</tbody>
+</table>
+<p>The wedge representation reduced computational expense while retaining the axial and radial dimensions needed to investigate transient flow behavior.</p>
+<h3 id="2-numerical-model">2. Numerical Model<a hidden class="anchor" aria-hidden="true" href="#2-numerical-model">#</a></h3>
+<p>The flow simulation was configured using OpenFOAM&rsquo;s <code>pimpleFoam</code> solver, employing the PIMPLE pressure–velocity coupling algorithm.</p>
+<p>The computational model used a transient, incompressible, laminar formulation with a prescribed sinusoidal inlet velocity.</p>
+<p>Temperature transport was configured separately through a scalar transport equation.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Operating Parameter</th>
+					<th>Value</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Working fluid</td>
+					<td>Water</td>
+			</tr>
+			<tr>
+					<td>Mean inlet velocity</td>
+					<td>0.5 m/s</td>
+			</tr>
+			<tr>
+					<td>Nominal Reynolds number</td>
+					<td>Approximately 9,000</td>
+			</tr>
+			<tr>
+					<td>Excitation frequency</td>
+					<td>2 MHz</td>
+			</tr>
+			<tr>
+					<td>Displacement-equivalent amplitude</td>
+					<td>25 µm</td>
+			</tr>
+			<tr>
+					<td>Inlet temperature</td>
+					<td>300 K</td>
+			</tr>
+			<tr>
+					<td>Wall temperature</td>
+					<td>350 K</td>
+			</tr>
+			<tr>
+					<td>Physical simulation duration</td>
+					<td>0.0002 s</td>
+			</tr>
+			<tr>
+					<td>Excitation cycles</td>
+					<td>400</td>
+			</tr>
+	</tbody>
+</table>
+<p><strong>Modeling distinction:</strong> The excitation was imposed through the inlet velocity boundary condition. The CFD model did not directly simulate mechanical wall vibration, compressible acoustic-wave propagation, or two-way fluid–structure interaction.</p>
+<h3 id="3-oscillatory-flow-excitation">3. Oscillatory Flow Excitation<a hidden class="anchor" aria-hidden="true" href="#3-oscillatory-flow-excitation">#</a></h3>
+<p>The imposed inlet velocity followed a harmonic formulation:</p>
+<p>[
+U(t)=U_0+A\omega\sin(\omega t)
+]</p>
+<p>where:</p>
 <ul>
-<li>analyze heat transfer enhancement</li>
-<li>compare vibrating vs non-vibrating systems</li>
+<li>(U_0) is the nominal mean inlet velocity.</li>
+<li>(A) is the displacement-equivalent amplitude.</li>
+<li>(\omega=2\pi f) is the angular frequency.</li>
+<li>(f) is the excitation frequency.</li>
 </ul>
-<h2 id="tools-used">Tools Used<a hidden class="anchor" aria-hidden="true" href="#tools-used">#</a></h2>
+<p>For the selected parameters, the calculated harmonic velocity amplitude was approximately <strong>314.16 m/s</strong>.</p>
+<p>This is the amplitude of the imposed velocity oscillation, not the mean flow velocity or a verified acoustic streaming velocity.</p>
+<h3 id="4-structural-acoustic-analysis">4. Structural-Acoustic Analysis<a hidden class="anchor" aria-hidden="true" href="#4-structural-acoustic-analysis">#</a></h3>
+<p>Analytical calculations based on Timoshenko beam theory were performed to investigate structural-wave propagation characteristics.</p>
+<p>Unlike Euler–Bernoulli beam theory, the Timoshenko formulation accounts for shear deformation and rotary inertia.</p>
+<p>The analytical investigation considered a steel pipe and estimated the relationship between excitation frequency, wavelength, and theoretical resonance conditions.</p>
+<p>The resulting estimates were used to inform the computational domain length.</p>
+<hr>
+<h2 id="numerical-investigation">Numerical Investigation<a hidden class="anchor" aria-hidden="true" href="#numerical-investigation">#</a></h2>
+<h3 id="mesh-sensitivity-assessment">Mesh Sensitivity Assessment<a hidden class="anchor" aria-hidden="true" href="#mesh-sensitivity-assessment">#</a></h3>
+<p>Three structured mesh configurations were examined to investigate the sensitivity of predicted velocity and temperature fields to spatial discretization.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Mesh</th>
+					<th style="text-align: right">Cells</th>
+					<th style="text-align: right">Maximum Velocity (m/s)</th>
+					<th style="text-align: right">Maximum Temperature (K)</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Coarse</td>
+					<td style="text-align: right">4,000</td>
+					<td style="text-align: right">433.6113</td>
+					<td style="text-align: right">299.8901</td>
+			</tr>
+			<tr>
+					<td>Medium</td>
+					<td style="text-align: right">16,000</td>
+					<td style="text-align: right">527.4200</td>
+					<td style="text-align: right">299.9960</td>
+			</tr>
+			<tr>
+					<td>Fine</td>
+					<td style="text-align: right">64,000</td>
+					<td style="text-align: right">614.8914</td>
+					<td style="text-align: right">299.9790</td>
+			</tr>
+	</tbody>
+</table>
+<p>The maximum velocity continued to change with increasing mesh resolution. The medium-to-fine difference was approximately 16.6% relative to the medium-mesh result.</p>
+<p>The 16,000-cell configuration was selected for the principal investigation as a computationally manageable mesh.</p>
+<p><strong>The assessment did not establish formal grid independence.</strong> Additional near-wall refinement and convergence testing would be required for reliable quantitative predictions.</p>
+<hr>
+<h2 id="results-and-discussion">Results and Discussion<a hidden class="anchor" aria-hidden="true" href="#results-and-discussion">#</a></h2>
+<h3 id="1-hydrodynamic-response">1. Hydrodynamic Response<a hidden class="anchor" aria-hidden="true" href="#1-hydrodynamic-response">#</a></h3>
+<p>The transient simulation generated velocity fields exhibiting spatial variations under the imposed high-frequency inlet excitation.</p>
+<p>The velocity contours and sampled profiles illustrated the short-duration response of the incompressible-flow model to harmonic forcing.</p>
+<p>The analytical framework separately estimated an acoustic streaming velocity of approximately <strong>21.30 m/s</strong>.</p>
+<p>However, the CFD results represented instantaneous velocity fields. A converged, time-averaged second-order acoustic streaming field was not independently established.</p>
+<p>Consequently, the numerical results should be interpreted as oscillatory inlet-driven flow rather than direct verification of acoustic streaming.</p>
+<h3 id="2-transient-thermal-response">2. Transient Thermal Response<a hidden class="anchor" aria-hidden="true" href="#2-transient-thermal-response">#</a></h3>
+<p>Temperature transport was investigated using a prescribed fluid inlet temperature of 300 K and a heated wall temperature of 350 K.</p>
+<p>The simulated temperature field remained close to the initial fluid temperature throughout most of the computational domain.</p>
+<p>At the final simulated time of 0.0002 s, the reported maximum internal-cell temperature was approximately <strong>300.109 K</strong>.</p>
+<p>The estimated thermal diffusion distance over this short interval was approximately 5.35 µm, substantially smaller than the nominal radial mesh spacing.</p>
+<p>This limited the ability of the numerical model to resolve near-wall thermal gradients and quantify sustained convective heat transfer enhancement.</p>
+<h3 id="3-analytical-resonance-predictions">3. Analytical Resonance Predictions<a hidden class="anchor" aria-hidden="true" href="#3-analytical-resonance-predictions">#</a></h3>
+<p>The Timoshenko-based calculations produced the following theoretical estimates:</p>
+<table>
+	<thead>
+			<tr>
+					<th>Parameter</th>
+					<th style="text-align: right">Analytical Estimate</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Excitation frequency</td>
+					<td style="text-align: right">2 MHz</td>
+			</tr>
+			<tr>
+					<td>Wavelength</td>
+					<td style="text-align: right">2.588 mm</td>
+			</tr>
+			<tr>
+					<td>Half-wavelength</td>
+					<td style="text-align: right">1.294 mm</td>
+			</tr>
+			<tr>
+					<td>Nearest half-wavelength mode</td>
+					<td style="text-align: right">773</td>
+			</tr>
+			<tr>
+					<td>Theoretical resonant length</td>
+					<td style="text-align: right">1.000284 m</td>
+			</tr>
+			<tr>
+					<td>Resonance amplification factor</td>
+					<td style="text-align: right">1.704</td>
+			</tr>
+	</tbody>
+</table>
+<p>These values represent analytical predictions rather than experimentally verified resonance characteristics or results of a coupled structural CFD simulation.</p>
+<h3 id="4-potential-heat-transfer-enhancement">4. Potential Heat Transfer Enhancement<a hidden class="anchor" aria-hidden="true" href="#4-potential-heat-transfer-enhancement">#</a></h3>
+<p>An analytical velocity-based correlation estimated a potential heat transfer enhancement factor of approximately <strong>5.17</strong>.</p>
+<p>This value was not calculated from CFD-derived Nusselt numbers or wall heat flux.</p>
+<p>Therefore, it should be treated as a theoretical estimate requiring further numerical and experimental validation, not as a demonstrated performance improvement.</p>
+<hr>
+<h2 id="key-research-findings">Key Research Findings<a hidden class="anchor" aria-hidden="true" href="#key-research-findings">#</a></h2>
+<p>The investigation produced several important observations:</p>
 <ul>
-<li>OpenFOAM</li>
-<li>CFD analysis</li>
+<li>A transient OpenFOAM framework was configured for prescribed high-frequency oscillatory inlet forcing.</li>
+<li>Velocity fields exhibited substantial variations under harmonic excitation.</li>
+<li>The short simulated interval limited the development and resolution of thermal transport.</li>
+<li>Analytical structural-wave calculations provided theoretical wavelength and resonance estimates.</li>
+<li>Mesh sensitivity remained significant, particularly for peak velocity predictions.</li>
+<li>Quantitative validation of acoustic streaming and sustained heat transfer enhancement requires more advanced numerical treatment.</li>
 </ul>
-<p>## Project Documentation</p>
-<p>The project presentation contains the technical details and findings of the double-pipe heat exchanger investigation.</p>
-<p>**[Download Project Presentation (PPTX)](/vamsi/files/double_pipe_heat_exchanger.pptx)**</p>
+<p>The primary outcome was the development and preliminary assessment of a simplified computational framework, rather than a validated heat exchanger performance optimization.</p>
+<hr>
+<h2 id="technical-challenges-and-limitations">Technical Challenges and Limitations<a hidden class="anchor" aria-hidden="true" href="#technical-challenges-and-limitations">#</a></h2>
+<h3 id="high-frequency-temporal-resolution">High-Frequency Temporal Resolution<a hidden class="anchor" aria-hidden="true" href="#high-frequency-temporal-resolution">#</a></h3>
+<p>At 2 MHz, the excitation period is only 0.5 µs. Accurately resolving such oscillations requires sufficiently small time steps and careful numerical verification.</p>
+<h3 id="near-wall-mesh-resolution">Near-Wall Mesh Resolution<a hidden class="anchor" aria-hidden="true" href="#near-wall-mesh-resolution">#</a></h3>
+<p>Acoustic viscous and thermal boundary layers can be substantially thinner than the characteristic bulk-flow mesh dimensions.</p>
+<p>The present structured mesh did not include dedicated near-wall refinement sufficient to resolve these regions.</p>
+<h3 id="acoustic-modeling">Acoustic Modeling<a hidden class="anchor" aria-hidden="true" href="#acoustic-modeling">#</a></h3>
+<p>The incompressible-flow formulation did not directly capture compressible acoustic-wave propagation or structural vibration of the pipe wall.</p>
+<h3 id="flow-regime-modeling">Flow-Regime Modeling<a hidden class="anchor" aria-hidden="true" href="#flow-regime-modeling">#</a></h3>
+<p>Although the nominal Reynolds number was approximately 9,000, the numerical formulation did not employ an explicit turbulence model.</p>
+<p>This limits the physical interpretation of the computed velocity and thermal fields.</p>
+<h3 id="validation">Validation<a hidden class="anchor" aria-hidden="true" href="#validation">#</a></h3>
+<p>The study did not establish formal grid convergence, experimental agreement, or a CFD-derived heat transfer enhancement factor.</p>
+<p>These limitations define the requirements for future development of the numerical framework.</p>
+<hr>
+<h2 id="future-research-directions">Future Research Directions<a hidden class="anchor" aria-hidden="true" href="#future-research-directions">#</a></h2>
+<p>Potential extensions of this work include:</p>
+<ol>
+<li>Implementing physically representative vibrating-wall boundary conditions or coupled fluid–structure interaction.</li>
+<li>Investigating compressible acoustic formulations to capture acoustic-wave propagation.</li>
+<li>Performing systematic mesh and time-step convergence studies.</li>
+<li>Resolving near-wall acoustic and thermal boundary layers.</li>
+<li>Comparing baseline and acoustically excited cases using wall heat flux, Nusselt number, and pressure-drop measurements.</li>
+<li>Performing frequency- and amplitude-dependent parametric investigations.</li>
+<li>Validating numerical predictions against published experimental measurements.</li>
+</ol>
+<hr>
+<h2 id="tools-and-technical-skills">Tools and Technical Skills<a hidden class="anchor" aria-hidden="true" href="#tools-and-technical-skills">#</a></h2>
+<table>
+	<thead>
+			<tr>
+					<th>Category</th>
+					<th>Methods / Tools</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>CFD</td>
+					<td>OpenFOAM</td>
+			</tr>
+			<tr>
+					<td>Solver</td>
+					<td>pimpleFoam</td>
+			</tr>
+			<tr>
+					<td>Meshing</td>
+					<td>blockMesh</td>
+			</tr>
+			<tr>
+					<td>Numerical methods</td>
+					<td>Transient finite-volume CFD, PIMPLE</td>
+			</tr>
+			<tr>
+					<td>Thermal modeling</td>
+					<td>Scalar temperature transport</td>
+			</tr>
+			<tr>
+					<td>Analytical modeling</td>
+					<td>Timoshenko beam theory</td>
+			</tr>
+			<tr>
+					<td>Research topics</td>
+					<td>Oscillatory flow, acoustic streaming, convective heat transfer</td>
+			</tr>
+			<tr>
+					<td>Numerical assessment</td>
+					<td>Mesh sensitivity, transient field analysis</td>
+			</tr>
+	</tbody>
+</table>
+<hr>
+<h2 id="project-documentation">Project Documentation<a hidden class="anchor" aria-hidden="true" href="#project-documentation">#</a></h2>
+<p><strong>Project:</strong> Enhancement of Heat Transfer in Heat Exchangers via Externally Introduced Acoustic Vibrations: A CFD-Based Investigation Using OpenFOAM</p>
+<p><strong>Institution:</strong> JNTUH University College of Engineering, Science and Technology Hyderabad</p>
+<p><strong>Project Guide:</strong> Ms. T. Ramadevi</p>
+<p><a href="/vamsi/files/double_pipe_heat_exchanger.pptx">Download Project Presentation (PPTX)</a></p>
+<hr>
+<h2 id="conclusion">Conclusion<a hidden class="anchor" aria-hidden="true" href="#conclusion">#</a></h2>
+<p>This project provided experience in configuring and investigating transient CFD simulations involving high-frequency oscillatory flow, numerical heat transfer, and analytical structural-acoustic modeling.</p>
+<p>The investigation demonstrated the importance of distinguishing between prescribed oscillatory motion, theoretically predicted acoustic streaming, and independently validated thermal enhancement.</p>
+<p>The computational framework and its identified limitations provide a foundation for more advanced research in ultrasound-assisted heat transfer, fluid–structure interactions, and computational thermal engineering.</p>
 
 
   </div>

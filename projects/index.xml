@@ -43,25 +43,11 @@
 &lt;p&gt;Capillary tubes act as the &lt;strong&gt;throttling device&lt;/strong&gt; in vapor compression refrigeration systems, connecting high-pressure and low-pressure regions.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>CFD Analysis of Heat Exchanger</title>
+      <title>Ultrasound-Assisted Heat Transfer | OpenFOAM</title>
       <link>https://vamsi-tangirala.github.io/vamsi/projects/heat-exchanger/</link>
       <pubDate>Sat, 07 Mar 2026 00:00:00 +0000</pubDate>
       <guid>https://vamsi-tangirala.github.io/vamsi/projects/heat-exchanger/</guid>
-      <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
-&lt;p&gt;CFD simulation of a heat exchanger under external vibration conditions.&lt;/p&gt;
-&lt;h2 id=&#34;objectives&#34;&gt;Objectives&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;analyze heat transfer enhancement&lt;/li&gt;
-&lt;li&gt;compare vibrating vs non-vibrating systems&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&#34;tools-used&#34;&gt;Tools Used&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;OpenFOAM&lt;/li&gt;
-&lt;li&gt;CFD analysis&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;## Project Documentation&lt;/p&gt;
-&lt;p&gt;The project presentation contains the technical details and findings of the double-pipe heat exchanger investigation.&lt;/p&gt;
-&lt;p&gt;**[Download Project Presentation (PPTX)](/vamsi/files/double_pipe_heat_exchanger.pptx)**&lt;/p&gt;</description>
+      <description>Transient CFD investigation of 2 MHz oscillatory flow in a heat exchanger, combining OpenFOAM simulations with analytical structural-acoustic modeling.</description>
     </item>
   </channel>
 </rss>
